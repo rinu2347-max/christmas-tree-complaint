@@ -18,6 +18,8 @@ ENTRY = (
 MAX_CHARS = 200
 OUTPUT_FILENAME = "entry.txt"
 
+__all__ = ["ENTRY", "MAX_CHARS", "OUTPUT_FILENAME", "validate_entry", "write_entry", "main"]
+
 
 def validate_entry(entry: str) -> str:
     """Return the entry unchanged, rejecting anything but one short line."""
